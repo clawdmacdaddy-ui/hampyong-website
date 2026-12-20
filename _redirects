@@ -1,0 +1,14 @@
+# Old site URLs -> new single-page anchors (301 keeps search equity)
+/menu.html     /#menu     301
+/menu          /#menu     301
+/visit.html    /#visit    301
+/visit         /#visit    301
+/groups.html   /#groups   301
+/groups        /#groups   301
+/home.html     /          301
+/index         /          301
+# Force apex + https (also set these at your host / DNS)
+http://www.hampyongnoodles.com/*   https://hampyongnoodles.com/:splat   301!
+https://www.hampyongnoodles.com/*  https://hampyongnoodles.com/:splat   301!
+# Anything else -> custom 404
+/*  /404.html  404

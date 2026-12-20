@@ -1,0 +1,9 @@
+/* TEAM */
+Restaurant: Hampyong Noodle 함평면옥
+Location: Carrollton, Texas, USA
+Contact: info@hampyongnoodles.com
+
+/* SITE */
+Last update: 2026/12/19
+Languages: English, Korean
+Standards: HTML5, CSS3

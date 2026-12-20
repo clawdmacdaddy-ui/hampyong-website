@@ -1,0 +1,4 @@
+Contact: mailto:info@hampyongnoodles.com
+Expires: 2027-12-19T00:00:00.000Z
+Preferred-Languages: en, ko
+Canonical: https://hampyongnoodles.com/.well-known/security.txt

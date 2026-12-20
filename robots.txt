@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# AI and search assistants are welcome
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://hampyongnoodles.com/sitemap.xml
